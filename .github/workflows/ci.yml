@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 24.22.3
+          node-version: 24.23.0
           cache: npm
       - run: npm ci
       - run: npm run lint
@@ -48,7 +48,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 24.22.3
+          node-version: 24.23.0
           cache: npm
       - run: npm ci
       # Chrome 本体を入れる。Chrome for Testing は使わない
@@ -70,7 +70,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
-          node-version: 24.22.3
+          node-version: 24.23.0
           cache: npm
       - run: npm ci
       - run: npm run lighthouse
