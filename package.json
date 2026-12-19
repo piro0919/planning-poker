@@ -2,11 +2,11 @@
   "dependencies": {
     "@react-hook/previous": "1.0.1",
     "@serwist/next": "9.6.0",
-    "@szhsin/react-menu": "4.5.2",
+    "@szhsin/react-menu": "4.5.3",
     "@vercel/analytics": "2.0.1",
     "copy-to-clipboard": "4.0.2",
-    "next": "16.5.1",
-    "next-intl": "4.17.1",
+    "next": "16.5.2",
+    "next-intl": "4.17.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hook-form": "7.93.0",
@@ -18,7 +18,7 @@
     "sass": "1.109.0",
     "sass-mq": "7.0.1",
     "serwist": "9.6.0",
-    "sweetalert2": "11.26.26",
+    "sweetalert2": "11.26.28",
     "sweetalert2-react-content": "5.1.2",
     "use-breakpoint": "4.0.10",
     "usehooks-ts": "3.1.1"
